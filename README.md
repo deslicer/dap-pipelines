@@ -2,6 +2,8 @@
 
 Public CI/CD templates for running the [`deslicer`](https://github.com/deslicer/cli) CLI on non-GitHub platforms.
 
+Documentation: [https://deslicer.ai/docs](https://deslicer.ai/docs)
+
 | Directory | Platform | Templates |
 |-----------|----------|-----------|
 | `gitlab/` | GitLab CI | `deslicer.gitlab-ci.yml`, `deslicer-multi-env.gitlab-ci.yml` |
